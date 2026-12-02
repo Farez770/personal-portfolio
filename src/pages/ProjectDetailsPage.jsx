@@ -89,6 +89,20 @@ export default function ProjectDetailsPage() {
                   <Github size={15} /> Repository URL to be added
                 </span>
               )}
+              {project.serverRepoUrl ? (
+                <a
+                  href={project.serverRepoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="outline-button"
+                >
+                  <Github size={15} /> Server repository
+                </a>
+              ) : (
+                <span className="outline-button cursor-default opacity-60">
+                  <Github size={15} /> Repository URL to be added
+                </span>
+              )}
             </div>
           </motion.div>
           <div className="mt-12 overflow-y-auto overflow-x-hidden project-scrollbar rounded-2xl border border-white/10 bg-[#17191e] max-h-[520px]">

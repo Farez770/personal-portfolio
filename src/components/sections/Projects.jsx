@@ -109,7 +109,19 @@ export default function Projects() {
                       rel="noreferrer"
                       className="inline-flex items-center gap-1.5 text-xs text-[#a1a3ad] transition hover:text-white"
                     >
-                      <Github size={13} /> Source
+                      <Github size={13} />
+                      Client Source
+                    </a>
+                  )}
+                  {project.serverRepoUrl && (
+                    <a
+                      href={project.serverRepoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs text-[#a1a3ad] transition hover:text-white"
+                    >
+                      <Github size={13} />
+                      Server Source
                     </a>
                   )}
                 </div>

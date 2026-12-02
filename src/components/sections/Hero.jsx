@@ -28,10 +28,10 @@ export default function Hero() {
       className="relative flex min-h-[760px] items-center overflow-hidden pt-18 sm:min-h-[820px] lg:min-h-[880px]"
     >
       {/* pt-28 */}
-      <div
+      {/* <div
         aria-hidden="true"
         className="absolute inset-0 bg-[url('/images/tech-portfolio-background.webp')] bg-cover bg-center opacity-45 sm:opacity-55"
-      />
+      /> */}
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-[linear-gradient(90deg,rgba(16,17,20,.84)_0%,rgba(16,17,20,.48)_48%,rgba(16,17,20,.78)_100%)]"
@@ -64,7 +64,7 @@ export default function Hero() {
             S. M. Asfaqur <span className="text-[#b8f550]">Rahman</span>
           </h1>
           <h2 className="mt-6 text-lg font-medium text-[#d5d6dc] md:text-xl lg:text-2xl">
-            Aspiring Full-Stack Web Developer
+            Full-Stack Web Developer
           </h2>
           <p className="mt-5 max-w-xl text-sm leading-7 text-[#c7c8cc] sm:text-base sm:leading-8">
             {/* text-[#a4a6b0] */}I build responsive web experiences with React
@@ -76,8 +76,9 @@ export default function Hero() {
               Explore my work <ArrowRight size={16} />
             </a>
             <a
-              href="/resume.pdf"
-              download="Asfaqur-Rahman-Resume.pdf"
+              href="/public/resume .pdf"
+              target="_blank"
+              // download="Asfaqur-Rahman-Resume.pdf"
               className="outline-button"
             >
               <Download size={16} /> Download resume
