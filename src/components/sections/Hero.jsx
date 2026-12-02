@@ -76,8 +76,9 @@ export default function Hero() {
               Explore my work <ArrowRight size={16} />
             </a>
             <a
-              href="/public/resume.pdf"
+              href="/resume.pdf"
               target="_blank"
+              rel="noopener noreferrer"
               // download="Asfaqur-Rahman-Resume.pdf"
               className="outline-button"
             >
